@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chi tiết sản phẩm - Shop Nhạc Cụ Nhất Thái</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+    <header>
+        <div
+            class="container-fluid site-topbar text-white p-2 px-3 d-flex flex-wrap align-items-center justify-content-between gap-2">
+            <a class="navbar-brand d-flex align-items-center text-white text-decoration-none m-0" href="index.html">
+                <img src="image/Gemini_Generated_Image_1nppsi1nppsi1npp.png" alt="Logo" width="54" height="54"
+                    class="rounded-2 bg-white p-1">
+                <span class="ms-2 fw-bold">Shop Nhạc Cụ Nhất Thái</span>
+            </a>
+
+            <ul class="nav d-flex flex-wrap m-0 align-items-center gap-1">
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="index.html">Trang Chủ</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="index.html#sell">Khuyến Mãi</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active fw-bold" href="products.html">Sản Phẩm</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="new.html">Tin Tức</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="contact.html">Liên hệ</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="cart.html">Giỏ Hàng</a>
+                </li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-3 fs-5 pe-2">
+                <a href="products.html" class="site-icon-btn" title="Tìm kiếm"><i class="bi bi-search"></i></a>
+                <a href="login.html" class="site-icon-btn" title="Tài khoản"><i class="bi bi-person"></i></a>
+                <a href="#site-footer" class="site-icon-btn" title="Địa chỉ"><i class="bi bi-geo-alt"></i></a>
+                <a href="cart.html" class="site-icon-btn position-relative" title="Giỏ hàng">
+                    <i class="bi bi-bag"></i>
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                        style="font-size: 10px;" id="countCart">
+                        0
+                    </span>
+                </a>
+            </div>
+        </div>
+
+        <div class="container-fluid site-category-bar">
+            <div class="container">
+                <ul class="nav flex-wrap">
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Tất cả nhạc cụ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Guitar Bass</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Trống</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">DJ Producer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Guitar điện</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Piano điện</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <div class="container pt-4">
+        <nav aria-label="breadcrumb" class="mb-3">
+            <ol class="breadcrumb small">
+                <li class="breadcrumb-item"><a href="index.html" class="text-decoration-none text-success">Trang chủ</a>
+                </li>
+                <li class="breadcrumb-item"><a href="products.html" class="text-decoration-none text-success">Sản
+                        phẩm</a></li>
+                <li class="breadcrumb-item active" aria-current="page" id="breadcrumb-name">Chi tiết sản phẩm</li>
+            </ol>
+        </nav>
+
+        <div class="row g-4">
+            <div class="col-md-7">
+                <div class="detail-gallery-card p-3">
+                    <div class="pic-big">
+                        <img src="image/gtbass/gtbass2.jpg" id="pic-big" alt="Hình sản phẩm">
+                    </div>
+                    <div class="d-flex flex-wrap gap-2 mt-3 justify-content-center" id="thumbList">
+                        <div class="frame active"><img src="image/gtbass/gtbass1.jpg" alt="Ảnh 1"></div>
+                        <div class="frame"><img src="image/gtbass/gtbass2.jpg" alt="Ảnh 2"></div>
+                        <div class="frame"><img src="image/gtbass/gtbass3.jpg" alt="Ảnh 3"></div>
+                        <div class="frame"><img src="image/gtbass/gtbass4.jpg" alt="Ảnh 4"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-5">
+                <div class="detail-info-card p-4 h-100 d-flex flex-column">
+                    <span class="badge bg-success-subtle text-success align-self-start mb-2 px-3 py-2 rounded-pill">
+                        Chính hãng · Bảo hành 12 tháng
+                    </span>
+                    <h2 class="fw-bold mb-2" id="detail-name">Đang tải sản phẩm...</h2>
+                    <p class="text-muted mb-3" id="detail-desc">Mô tả sản phẩm đang được cập nhật.</p>
+
+                    <div class="detail-price-tag mb-4" id="detail-price">10.000.000₫</div>
+
+                    <div class="mb-3">
+                        <label class="fw-semibold small text-uppercase text-muted d-block mb-2">Màu sắc</label>
+                        <div class="d-flex gap-2" id="colorOptions">
+                            <div class="circle bg-danger active" title="Đỏ"></div>
+                            <div class="circle bg-dark" title="Đen"></div>
+                            <div class="circle bg-warning" title="Vàng"></div>
+                            <div class="circle bg-success" title="Xanh lá"></div>
+                        </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="fw-semibold small text-uppercase text-muted d-block mb-2">Phiên bản / Trọng
+                            lượng</label>
+                        <div class="d-flex flex-wrap gap-2" id="sizeOptions">
+                            <div class="square active">1kg</div>
+                            <div class="square">2kg</div>
+                            <div class="square">3kg</div>
+                            <div class="square">4kg</div>
+                        </div>
+                    </div>
+
+                    <div id="cartAlert" class="alert alert-success py-2 px-3 small d-none" role="alert">
+                        <i class="bi bi-check-circle-fill me-1"></i> Đã thêm sản phẩm vào giỏ hàng!
+                    </div>
+
+                    <div class="d-flex gap-2 mt-auto pt-3">
+                        <button type="button" class="btn-add-cart-outline flex-fill" id="btnAddCart">
+                            <i class="bi bi-cart-plus me-1"></i>Thêm vào giỏ
+                        </button>
+                        <button type="button" class="btn-buy-now flex-fill" id="btnBuyNow">
+                            <i class="bi bi-bag-check me-1"></i>Mua ngay
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-4">
+        <div class="detail-desc-card p-4">
+            <div class="section-heading-wrap mt-0">
+                <h2>Thông tin sản phẩm</h2>
+            </div>
+
+            <div class="mb-3">
+                <strong>► Dingwall NG-3</strong>
+                <ul class="mt-2">
+                    <li>Là mẫu đàn bass đặc trưng (signature) của Adam "Nolly" Getgood, tay bass của ban nhạc
+                        progressive metal đình đám Periphery. Phản ánh phong cách chơi nhạc đòi hỏi kỹ thuật cao của
+                        Nolly, NG-3 có thể đáp ứng nhu cầu của bất kỳ tay bass hiện đại nào nhờ hàng loạt tính năng tiên
+                        tiến.</li>
+                    <li>Dingwall nổi tiếng với việc chế tác các nhạc cụ có chất lượng cao nhất, và NG-3 cũng không phải
+                        là ngoại lệ. Nâng tầm thiết kế truyền thống với cấu trúc đa tỷ lệ (multi-scale), cây bass này
+                        mang lại khả năng chơi tuyệt vời đồng thời phát ra những âm sắc chính xác nhất mà bạn từng được
+                        nghe từ một cây bass.</li>
+                </ul>
+            </div>
+
+            <div class="mb-3">
+                <strong>► Cấu tạo</strong>
+                <ul class="mt-2">
+                    <li>NG-3 sở hữu thiết kế thân đàn thanh lịch và sắc sảo, nổi bật với miếng gảy (pickguard) in họa
+                        tiết sợi carbon. Với thân đàn làm từ gỗ Tuyết tùng (Alder), loại gỗ này mang lại dải trung
+                        (mid-range) mạnh mẽ, tiếng trầm (lows) cân bằng và tiếng cao (highs) giòn giã, giúp các nốt nhạc
+                        vang lên rộng mở nhưng đầy sống động.</li>
+                    <li>Kết hợp với cần đàn gỗ Phong (Maple) dạng bắt vít (bolt-on), chất liệu mang lại âm thanh sáng
+                        này càng làm nổi bật sự hiện diện của dải âm cao. Thiết kế ghép 5 mảnh của cần đàn mang lại độ
+                        bền và sự ổn định kinh ngạc, tăng cường độ rõ nét và lực đánh (attack) của nốt nhạc.</li>
+                </ul>
+            </div>
+
+            <div class="mb-3">
+                <strong>► Thiết kế Đa Tỷ Lệ (Multi-Scale)</strong>
+                <ul class="mt-2">
+                    <li>Với chiều dài dây 37 inch ở dây B trầm và 34 inch ở dây G, độ căng dây cao hơn ở các dây trầm
+                        giúp cây bass có thêm độ uy lực (punch) và sự rõ ràng ở những dải âm quan trọng nhất.</li>
+                    <li>Sử dụng phím đàn xòe quạt (fanned frets), thiết kế này cho phép căn chỉnh âm điệu (intonation)
+                        cực kỳ chính xác trên toàn bộ mặt phím, với góc đặt nghiêng phù hợp với vị trí nghỉ tự nhiên của
+                        bàn tay.</li>
+                </ul>
+            </div>
+
+            <div class="mb-3">
+                <strong>► Hệ thống Điện tử & Phần cứng</strong>
+                <ul class="mt-2">
+                    <li>NG-3 được lắp đặt 3 pickup FD-3N do Dingwall thiết kế với lực đầu ra mạnh mẽ, sử dụng nam châm
+                        Neodymium để cải thiện độ chi tiết và phản hồi dải trung-cao.</li>
+                    <li>Sở hữu núm điều chỉnh âm lượng tổng, bộ chọn pickup xoay 4 chiều, công tắc Active/Passive cùng
+                        bộ tiền khuếch đại Darkglass 3-band EQ giúp bạn tùy chỉnh âm thanh phù hợp với nhiều thể loại
+                        nhạc.</li>
+                    <li>Trang bị khóa lên dây dạng mở siêu nhẹ và cầu đàn dạng bậc thang tùy chỉnh cao giúp dây rung tự
+                        do, cho độ ngân (sustain) và cộng hưởng tốt hơn.</li>
+                </ul>
+            </div>
+
+            <div class="mb-3">
+                <strong>► THÔNG SỐ & ĐÁNH GIÁ</strong>
+                <ul class="mt-2">
+                    <li><strong>Đánh giá:</strong> XUẤT SẮC 5 TRÊN 5 - Đánh giá sản phẩm</li>
+                    <li><strong>Đáng giá tiền:</strong> Xuất sắc</li>
+                    <li><strong>Ngoại hình:</strong> Nổi bật</li>
+                    <li><strong>Độ bền:</strong> Nổi bật</li>
+                </ul>
+            </div>
+
+            <div class="row g-4 pt-2 border-top">
+                <div class="col-md-6">
+                    <h5 class="fw-bold mb-2">Thông tin tóm tắt</h5>
+                    <ul>
+                        <li><strong>Tên sản phẩm:</strong> <span id="spec-product-name">Đàn Bass 5 Dây Dingwall
+                                NG-3</span></li>
+                        <li><strong>Giá bán:</strong> <span id="spec-price"
+                                class="text-success fw-bold">10.000.000₫</span></li>
+                    </ul>
+                </div>
+
+                <div class="col-md-6">
+                    <h5 class="fw-bold mb-2">Dịch vụ đi kèm tại cửa hàng</h5>
+                    <ul>
+                        <li><strong>Click & Collect:</strong> Mua online và nhận tại cửa hàng.</li>
+                        <li><strong>Giao hàng toàn quốc & quốc tế:</strong> Đóng gói chống sốc chuyên dụng cho nhạc cụ.
+                        </li>
+                        <li><strong>Hỗ trợ từ chuyên gia:</strong> Tư vấn setup và chọn nhạc cụ phù hợp.</li>
+                        <li><strong>Tích điểm thành viên:</strong> Tích điểm Loyalty Points cho mỗi đơn hàng.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer id="site-footer" class="bg-dark text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <h4 class="fw-bold text-uppercase">Nhạc Cụ Nhất Thái®</h4>
+                    <p class="text-secondary">
+                        Địa chỉ: Số 123 Đường ABC, TP. HCM<br>
+                        Điện thoại: 0123 456 789
+                    </p>
+                    <div class="d-flex gap-3 fs-4">
+                        <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-4">
+                    <h5 class="fw-bold">Danh mục sản phẩm</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">Guitar
+                                điện</a></li>
+                        <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">Guitar
+                                bass</a></li>
+                        <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">DJ
+                                Producer</a></li>
+                        <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">Trống</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-4">
+                    <h5 class="fw-bold">Hỗ trợ khách hàng</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="new.html" class="text-secondary text-decoration-none">Hướng dẫn mua
+                                hàng</a></li>
+                        <li class="mb-2"><a href="new.html" class="text-secondary text-decoration-none">Chính sách đổi
+                                trả</a></li>
+                        <li class="mb-2"><a href="new.html" class="text-secondary text-decoration-none">Tin tức & Kiến
+                                thức</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top border-secondary mt-4 pt-3 text-center text-secondary small">
+                © 2026 Shop Nhạc Cụ Nhất Thái. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script>
+        const id = new URLSearchParams(window.location.search).get("id");
+        const sp = products.find(a => a.id == id) || products[0];
+
+        if (sp) {
+            document.title = `${sp.name} - Shop Nhạc Cụ Nhất Thái`;
+            document.getElementById("pic-big").src = `image/${sp.img}`;
+            document.getElementById("detail-name").textContent = sp.name;
+            document.getElementById("breadcrumb-name").textContent = sp.name;
+            document.getElementById("detail-desc").textContent = sp.describe || "";
+            document.getElementById("detail-price").textContent = sp.price;
+            document.getElementById("spec-product-name").textContent = sp.name;
+            document.getElementById("spec-price").textContent = sp.price;
+
+            const firstThumb = document.querySelector("#thumbList .frame img");
+            if (firstThumb) firstThumb.src = `image/${sp.img}`;
+        }
+
+        // Chuyển ảnh khi bấm vào thumbnail
+        document.querySelectorAll("#thumbList .frame").forEach(frame => {
+            frame.addEventListener("click", () => {
+                document.querySelectorAll("#thumbList .frame").forEach(f => f.classList.remove("active"));
+                frame.classList.add("active");
+                const img = frame.querySelector("img");
+                if (img) document.getElementById("pic-big").src = img.src;
+            });
+        });
+
+        // Chọn màu sắc & kích thước
+        document.querySelectorAll("#colorOptions .circle").forEach(circle => {
+            circle.addEventListener("click", () => {
+                document.querySelectorAll("#colorOptions .circle").forEach(c => c.classList.remove("active"));
+                circle.classList.add("active");
+            });
+        });
+
+        document.querySelectorAll("#sizeOptions .square").forEach(sq => {
+            sq.addEventListener("click", () => {
+                document.querySelectorAll("#sizeOptions .square").forEach(s => s.classList.remove("active"));
+                sq.classList.add("active");
+            });
+        });
+
+        function addToCart(redirectToCart) {
+            if (!sp) return;
+            let cart = JSON.parse(localStorage.getItem("cart") || "[]");
+            const existing = cart.find(item => item.id == sp.id);
+            if (existing) {
+                existing.qty = (existing.qty || 1) + 1;
+            } else {
+                cart.push({ ...sp, qty: 1 });
+            }
+            localStorage.setItem("cart", JSON.stringify(cart));
+
+            const totalQty = cart.reduce((sum, item) => sum + (item.qty || 1), 0);
+            const countEl = document.getElementById("countCart");
+            if (countEl) countEl.textContent = totalQty;
+
+            if (redirectToCart) {
+                window.location.href = "cart.html";
+            } else {
+                const alertBox = document.getElementById("cartAlert");
+                alertBox.classList.remove("d-none");
+                setTimeout(() => alertBox.classList.add("d-none"), 2200);
+            }
+        }
+
+        document.getElementById("btnAddCart").addEventListener("click", () => addToCart(false));
+        document.getElementById("btnBuyNow").addEventListener("click", () => addToCart(true));
+    </script>
+    <script src="js/countCart.js"></script>
+</body>
+
+</html>

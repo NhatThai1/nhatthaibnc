@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng - Shop Nhạc Cụ Nhất Thái</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <div
+            class="container-fluid site-topbar text-white p-2 px-3 d-flex flex-wrap align-items-center justify-content-between gap-2">
+            <a class="navbar-brand d-flex align-items-center text-white text-decoration-none m-0" href="index.html">
+                <img src="image/Gemini_Generated_Image_1nppsi1nppsi1npp.png" alt="Logo" width="54" height="54"
+                    class="rounded-2 bg-white p-1">
+                <span class="ms-2 fw-bold">Shop Nhạc Cụ Nhất Thái</span>
+            </a>
+
+            <ul class="nav d-flex flex-wrap m-0 align-items-center gap-1">
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="index.html">Trang Chủ</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="index.html#sell">Khuyến Mãi</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="products.html">Sản Phẩm</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="new.html">Tin Tức</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="contact.html">Liên hệ</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active fw-bold" href="cart.html">Giỏ Hàng</a>
+                </li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-3 fs-5 pe-2">
+                <a href="products.html" class="site-icon-btn" title="Tìm kiếm"><i class="bi bi-search"></i></a>
+                <a href="login.html" class="site-icon-btn" title="Tài khoản"><i class="bi bi-person"></i></a>
+                <a href="#site-footer" class="site-icon-btn" title="Địa chỉ"><i class="bi bi-geo-alt"></i></a>
+                <a href="cart.html" class="site-icon-btn position-relative" title="Giỏ hàng">
+                    <i class="bi bi-bag"></i>
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                        style="font-size: 10px;" id="countCart">
+                        0
+                    </span>
+                </a>
+            </div>
+        </div>
+
+        <div class="container-fluid site-category-bar">
+            <div class="container">
+                <ul class="nav flex-wrap">
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Tất cả nhạc cụ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Guitar Bass</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Trống</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">DJ Producer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Guitar điện</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Piano điện</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <div class="container my-4">
+        <div class="section-heading-wrap mt-0">
+            <h1>Thông tin giỏ hàng</h1>
+        </div>
+
+        <div class="cart-table-wrap" id="cart" style="display: block;">
+            <table class="cart-table text-center align-middle">
+                <thead>
+                    <tr>
+                        <th>STT</th>
+                        <th>Tên sản phẩm</th>
+                        <th>Hình</th>
+                        <th>Giá</th>
+                        <th>Số lượng</th>
+                        <th>Thành tiền</th>
+                        <th>Thao tác</th>
+                    </tr>
+                </thead>
+                <tbody id="showcart"></tbody>
+                <tfoot>
+                    <tr class="cart-total-row">
+                        <th>Tổng thành tiền</th>
+                        <th colspan="5" id="tongtien" class="text-end pe-4 text-success fs-5">0₫</th>
+                        <th>
+                            <button type="button" class="btn-buy-now w-100" onclick="thanhToan()">
+                                Thanh toán
+                            </button>
+                        </th>
+                    </tr>
+                </tfoot>
+            </table>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="section-heading-wrap">
+            <h2>Sản phẩm hot</h2>
+        </div>
+        <div class="row g-4" id="product-hot"></div>
+    </div>
+
+    <footer id="site-footer" class="bg-dark text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <h4 class="fw-bold text-uppercase">Nhạc Cụ Nhất Thái®</h4>
+                    <p class="text-secondary">
+                        Địa chỉ: Số 123 Đường ABC, TP. HCM<br>
+                        Điện thoại: 0123 456 789
+                    </p>
+                    <div class="d-flex gap-3 fs-4">
+                        <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-4">
+                    <h5 class="fw-bold">Danh mục sản phẩm</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">Guitar
+                                điện</a></li>
+                        <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">Guitar
+                                bass</a></li>
+                        <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">DJ
+                                Producer</a></li>
+                        <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">Trống</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-4">
+                    <h5 class="fw-bold">Hỗ trợ khách hàng</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="new.html" class="text-secondary text-decoration-none">Hướng dẫn mua
+                                hàng</a></li>
+                        <li class="mb-2"><a href="new.html" class="text-secondary text-decoration-none">Chính sách đổi
+                                trả</a></li>
+                        <li class="mb-2"><a href="new.html" class="text-secondary text-decoration-none">Tin tức & Kiến
+                                thức</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-top border-secondary mt-4 pt-3 text-center text-secondary small">
+                © 2026 Shop Nhạc Cụ Nhất Thái. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script>
+        let hotHtml = "";
+        for (let i = 0; i < products.length; i++) {
+            const item = products[i];
+            hotHtml += `
+                <div class="col-12 col-sm-6 col-md-3">
+                    <div class="product">
+                        <div class="product-img-box">
+                            <img src="image/${item.img}" alt="${item.name}">
+                        </div>
+                        <div class="product-body">
+                            <h3>${item.name}</h3>
+                            <p>${item.describe}</p>
+                            <h4>${item.price}</h4>
+                            <div class="product-actions">
+                                <button type="button" class="btn-buy-now" onclick="addCart(${i}, ${item.id})">
+                                    <i class="bi bi-bag-plus me-1"></i>Mua ngay
+                                </button>
+                                <button type="button" class="btn-detail-soft" onclick="detail(${item.id})">
+                                    Chi tiết
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+        document.getElementById("product-hot").innerHTML = hotHtml;
+
+        function detail(id) {
+            window.location.href = `detail.html?id=${id}`;
+        }
+
+        let giohang = JSON.parse(localStorage.getItem("giohang_Storage")) || [];
+
+        function parsePrice(val) {
+            if (typeof val === "number") return val;
+            return Number(String(val || "0").replace(/[^\d]/g, "")) || 0;
+        }
+
+        function syncCartBadge() {
+            const countEl = document.getElementById("countCart");
+            if (countEl) {
+                const totalQty = giohang.reduce((sum, item) => sum + (Number(item.sl) || 1), 0);
+                countEl.textContent = totalQty;
+            }
+            if (typeof countCart === "function") {
+                countCart();
+            }
+        }
+
+        function addCart(index, ID) {
+            const existingIdx = giohang.findIndex(item => item.id == ID);
+            if (existingIdx !== -1) {
+                giohang[existingIdx].sl = (Number(giohang[existingIdx].sl) || 1) + 1;
+                alert("Sản phẩm đã có trong giỏ hàng, số lượng sẽ tăng 1");
+            } else {
+                const newItem = { ...products[index], sl: 1 };
+                giohang.push(newItem);
+                alert("Sản phẩm đã được thêm vào giỏ hàng");
+            }
+
+            localStorage.setItem("giohang_Storage", JSON.stringify(giohang));
+            viewCart();
+            syncCartBadge();
+        }
+
+        function changeQty(i, delta) {
+            if (!giohang[i]) return;
+            const nextQty = (Number(giohang[i].sl) || 1) + delta;
+            if (nextQty <= 0) {
+                remove(i);
+                return;
+            }
+            giohang[i].sl = nextQty;
+            localStorage.setItem("giohang_Storage", JSON.stringify(giohang));
+            viewCart();
+            syncCartBadge();
+        }
+
+        function viewCart() {
+            let tongtien = 0;
+            let kq = "";
+            document.getElementById("cart").style.display = "block";
+
+            if (giohang.length === 0) {
+                kq = `
+                    <tr>
+                        <td colspan="7" class="py-4 text-muted">
+                            Giỏ hàng của bạn đang trống. Hãy chọn thêm nhạc cụ yêu thích bên dưới nhé!
+                        </td>
+                    </tr>
+                `;
+            } else {
+                for (let i = 0; i < giohang.length; i++) {
+                    const unitPrice = parsePrice(giohang[i].price);
+                    const qty = Number(giohang[i].sl) || 1;
+                    const thanhtien = unitPrice * qty;
+                    tongtien += thanhtien;
+
+                    kq += `
+                        <tr>
+                            <td>${i + 1}</td>
+                            <td class="fw-semibold text-start">${giohang[i].name}</td>
+                            <td><img src="image/${giohang[i].img}" alt="${giohang[i].name}" style="width: 48px; height: 48px; object-fit: contain;"></td>
+                            <td>${unitPrice.toLocaleString("vi-VN")}₫</td>
+                            <td>
+                                <div class="d-inline-flex align-items-center gap-2">
+                                    <button type="button" class="btn-qty" onclick="changeQty(${i}, -1)">-</button>
+                                    <span class="fw-bold px-1">${qty}</span>
+                                    <button type="button" class="btn-qty" onclick="changeQty(${i}, 1)">+</button>
+                                </div>
+                            </td>
+                            <td class="fw-bold text-success">${thanhtien.toLocaleString("vi-VN")}₫</td>
+                            <td>
+                                <button type="button" class="btn-remove-item" onclick="remove(${i})">
+                                    <i class="bi bi-trash3 me-1"></i>Xoá
+                                </button>
+                            </td>
+                        </tr>
+                    `;
+                }
+            }
+
+            document.getElementById("showcart").innerHTML = kq;
+            document.getElementById("tongtien").innerText = `${tongtien.toLocaleString("vi-VN")}₫`;
+        }
+
+        function remove(i) {
+            giohang.splice(i, 1);
+            localStorage.setItem("giohang_Storage", JSON.stringify(giohang));
+            viewCart();
+            syncCartBadge();
+        }
+
+        function thanhToan() {
+            if (giohang.length === 0) {
+                alert("Giỏ hàng của bạn đang trống!");
+                return;
+            }
+
+            let tongtien = 0;
+            for (let i = 0; i < giohang.length; i++) {
+                tongtien += parsePrice(giohang[i].price) * (Number(giohang[i].sl) || 1);
+            }
+
+            const xacnhan = confirm(
+                "Bạn có chắc chắn muốn đặt hàng không?\n" +
+                "Tổng tiền: " + tongtien.toLocaleString("vi-VN") + "₫"
+            );
+
+            if (xacnhan) {
+                alert("Đặt hàng thành công!\nCảm ơn bạn đã mua hàng tại Shop Nhạc Cụ Nhất Thái.");
+                giohang = [];
+                localStorage.setItem("giohang_Storage", JSON.stringify(giohang));
+                viewCart();
+                syncCartBadge();
+            }
+        }
+
+        viewCart();
+        syncCartBadge();
+    </script>
+
+    <script src="js/countCart.js"></script>
+</body>
+
+</html>

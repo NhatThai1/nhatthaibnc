@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chủ - Shop Nhạc Cụ Nhất Thái</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        if (localStorage.getItem("isLoggedIn") !== "true") {
+            window.location.replace("login.html");
+        }
+    </script>
+</head>
+
+<body>
+
+    <header>
+        <div
+            class="container-fluid site-topbar text-white p-2 px-3 d-flex flex-wrap align-items-center justify-content-between gap-2">
+            <a class="navbar-brand d-flex align-items-center text-white text-decoration-none m-0" href="index.html">
+                <img src="image/Gemini_Generated_Image_1nppsi1nppsi1npp.png" alt="Logo" width="54" height="54"
+                    class="rounded-2 bg-white p-1">
+                <span class="ms-2 fw-bold">Shop Nhạc Cụ Nhất Thái</span>
+            </a>
+
+            <ul class="nav d-flex flex-wrap m-0 align-items-center gap-1">
+                <li class="nav-item">
+                    <a class="nav-link active fw-bold" href="index.html">Trang Chủ</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="#sell">Khuyến Mãi</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="products.html">Sản Phẩm</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="new.html">Tin Tức</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="contact.html">Liên hệ</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link fw-bold" href="cart.html">Giỏ Hàng</a>
+                </li>
+            </ul>
+
+            <div class="d-flex align-items-center gap-3 fs-5 pe-2">
+                <a href="products.html" class="site-icon-btn" title="Tìm kiếm"><i class="bi bi-search"></i></a>
+                <a href="login.html" class="site-icon-btn" title="Tài khoản"><i class="bi bi-person"></i></a>
+                <a href="#site-footer" class="site-icon-btn" title="Địa chỉ"><i class="bi bi-geo-alt"></i></a>
+                <a href="cart.html" class="site-icon-btn position-relative" title="Giỏ hàng">
+                    <i class="bi bi-bag"></i>
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+                        style="font-size: 10px;" id="countCart">
+                        0
+                    </span>
+                </a>
+            </div>
+        </div>
+
+        <div class="container-fluid site-category-bar">
+            <div class="container">
+                <ul class="nav flex-wrap">
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Tất cả nhạc cụ</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Guitar Bass</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Trống</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">DJ Producer</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Guitar điện</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Piano điện</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <div class="container pt-3">
+        <div class="row">
+            <div class="banner">
+                <div id="demo" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+                    </div>
+
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="image/a1.png" alt="Banner 1" class="d-block w-100">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="image/a2.png" alt="Banner 2" class="d-block w-100">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="image/a3.png" alt="Banner 3" class="d-block w-100">
+                        </div>
+                    </div>
+
+                    <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon"></span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+                        <span class="carousel-control-next-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="section-heading-wrap">
+            <h1>Sản phẩm khuyến mãi</h1>
+        </div>
+        <div class="row g-4" id="sell"></div>
+    </div>
+
+    <div class="container">
+        <div class="section-heading-wrap">
+            <h2>Sản phẩm bán chạy</h2>
+        </div>
+        <div class="row g-4" id="best-selling"></div>
+    </div>
+
+    <div class="container">
+        <div class="section-heading-wrap">
+            <h2>Sản phẩm hot</h2>
+        </div>
+        <div class="row g-4" id="product-hot"></div>
+    </div>
+
+    <footer id="site-footer" class="bg-dark text-white pt-5 pb-3 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-6 col-lg-4">
+                    <h4 class="fw-bold text-uppercase">Nhạc Cụ Nhất Thái®</h4>
+                    <p class="text-secondary">
+                        Phong cách trẻ trung, năng động.
+                        Tự tin thể hiện cá tính âm nhạc của bạn.
+                    </p>
+                    <div class="d-flex gap-3 fs-4">
+                        <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-4">
+                    <h5 class="fw-bold">Danh mục sản phẩm</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">Guitar
+                                điện</a></li>
+                        <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">Guitar
+                                bass</a></li>
+                        <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">DJ
+                                Producer</a></li>
+                        <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">Trống</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-6 col-lg-4">
+                    <h5 class="fw-bold">Hỗ trợ khách hàng</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="new.html" class="text-secondary text-decoration-none">Hướng dẫn mua
+                                hàng</a></li>
+                        <li class="mb-2"><a href="new.html" class="text-secondary text-decoration-none">Chính sách đổi
+                                trả</a></li>
+                        <li class="mb-2"><a href="new.html" class="text-secondary text-decoration-none">Tin tức & Kiến
+                                thức</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/products.js"></script>
+    <script>
+        function renderProductCard(item) {
+            return `
+                <div class="col-12 col-sm-6 col-md-3">
+                    <div class="product">
+                        <div class="product-img-box">
+                            <img src="image/${item.img}" alt="${item.name}">
+                        </div>
+                        <div class="product-body">
+                            <h3>${item.name}</h3>
+                            <p>${item.describe}</p>
+                            <h4>${item.price}</h4>
+                            <div class="product-actions">
+                                <button type="button" class="btn-buy-now" onclick="buyNow(${item.id})">
+                                    <i class="bi bi-bag-plus me-1"></i>Mua ngay
+                                </button>
+                                <button type="button" class="btn-detail-soft" onclick="detail(${item.id})">
+                                    Chi tiết
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        const sell = products.filter(a => a.special == "sell");
+        const bestselling = products.filter(a => a.special == "best-selling");
+        const producthot = products.filter(a => a.special == "product-hot");
+
+        document.getElementById("sell").innerHTML = sell.map(renderProductCard).join("");
+        document.getElementById("best-selling").innerHTML = bestselling.map(renderProductCard).join("");
+        document.getElementById("product-hot").innerHTML = producthot.map(renderProductCard).join("");
+
+        function detail(id) {
+            window.location.href = `detail.html?id=${id}`;
+        }
+
+        function buyNow(id) {
+            const chosen = products.find(p => p.id == id);
+            if (!chosen) return;
+
+            let cart = JSON.parse(localStorage.getItem("cart") || "[]");
+            const existing = cart.find(item => item.id == id);
+            if (existing) {
+                existing.qty = (existing.qty || 1) + 1;
+            } else {
+                cart.push({ ...chosen, qty: 1 });
+            }
+            localStorage.setItem("cart", JSON.stringify(cart));
+
+            const totalQty = cart.reduce((sum, item) => sum + (item.qty || 1), 0);
+            const countEl = document.getElementById("countCart");
+            if (countEl) countEl.textContent = totalQty;
+
+            window.location.href = "cart.html";
+        }
+    </script>
+
+    <script src="js/countCart.js"></script>
+     <script src="js/chatbot.js"></script>
+</body>
+
+</html>

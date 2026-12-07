@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tin tức, kiến thức và kinh nghiệm chọn mua nhạc cụ tại Shop Nhạc Cụ Nhất Thái.">
+  <title>Tin tức - Shop Nhạc Cụ Nhất Thái</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/new.css">
+</head>
+
+<body>
+  <header>
+    <div class="container-fluid site-topbar text-white p-2 px-3 d-flex flex-wrap align-items-center justify-content-between gap-2">
+      <a class="navbar-brand d-flex align-items-center text-white text-decoration-none m-0" href="index.html">
+        <img src="image/Gemini_Generated_Image_1nppsi1nppsi1npp.png" alt="Logo" width="54" height="54" class="rounded-2 bg-white p-1">
+        <span class="ms-2 fw-bold">Shop Nhạc Cụ Nhất Thái</span>
+      </a>
+
+      <ul class="nav d-flex flex-wrap m-0 align-items-center gap-1">
+        <li class="nav-item">
+          <a class="nav-link fw-bold" href="index.html">Trang Chủ</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-bold" href="index.html#sell">Khuyến Mãi</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-bold" href="products.html">Sản Phẩm</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active fw-bold" href="new.html">Tin Tức</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-bold" href="cart.html">Liên hệ</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link fw-bold" href="cart.html">Giỏ Hàng</a>
+        </li>
+      </ul>
+
+      <div class="d-flex align-items-center gap-3 fs-5 pe-2">
+        <a href="products.html" class="site-icon-btn" title="Tìm kiếm"><i class="bi bi-search"></i></a>
+        <a href="login.html" class="site-icon-btn" title="Tài khoản"><i class="bi bi-person"></i></a>
+        <a href="#site-footer" class="site-icon-btn" title="Địa chỉ"><i class="bi bi-geo-alt"></i></a>
+        <a href="cart.html" class="site-icon-btn position-relative" title="Giỏ hàng">
+          <i class="bi bi-bag"></i>
+          <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger"
+            style="font-size: 10px;" id="countCart">
+            0
+          </span>
+        </a>
+      </div>
+    </div>
+
+    <div class="container-fluid site-category-bar">
+      <div class="container">
+        <ul class="nav flex-wrap">
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">Tất cả nhạc cụ</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">Guitar Bass</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">Trống</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">DJ Producer</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">Guitar điện</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="products.html">Piano điện</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="news-intro">
+      <div class="container">
+        <div class="news-breadcrumb">
+          <a href="index.html">Trang chủ</a>
+          <i class="bi bi-chevron-right"></i>
+          <span>Tin tức</span>
+        </div>
+        <div class="news-intro-copy">
+          <span class="news-eyebrow">GÓC KIẾN THỨC ÂM NHẠC</span>
+          <h1>Tin tức & kiến thức<br><em>dành cho người yêu nhạc</em></h1>
+          <p>Cập nhật xu hướng, khám phá nhạc cụ và tích lũy kinh nghiệm để hành trình âm nhạc của bạn thú vị hơn mỗi ngày.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container news-featured-section">
+      <div class="news-section-heading">
+        <div>
+          <span class="news-eyebrow">ĐỪNG BỎ LỠ</span>
+          <h2>Bài viết nổi bật</h2>
+        </div>
+        <span class="news-heading-note">Những nội dung được tuyển chọn dành cho bạn</span>
+      </div>
+      <article class="news-featured" id="featuredArticle">
+        <div class="news-featured-image">
+          <img id="featuredImage" src="image/gt/gt1.jpg" alt="Guitar điện">
+        </div>
+        <div class="news-featured-content">
+          <span class="news-tag" id="featuredCategory">GUITAR</span>
+          <div class="news-meta">
+            <span id="featuredDate">Kiến thức · 20/11/2026</span>
+            <span><i class="bi bi-clock"></i> 6 phút đọc</span>
+          </div>
+          <h2 id="featuredTitle">Bắt đầu với Guitar điện: Những điều người mới chơi cần biết</h2>
+          <p id="featuredExcerpt">Từ cách chọn cây đàn đầu tiên đến những phụ kiện cơ bản, cùng tìm hiểu các bước để bắt đầu hành trình guitar điện.</p>
+          <button class="news-read-link" id="featuredRead" type="button">Đọc bài viết <i class="bi bi-arrow-up-right"></i></button>
+        </div>
+      </article>
+    </section>
+
+    <section class="container news-list-section" id="all-news">
+      <div class="news-section-heading news-list-heading">
+        <div>
+          <span class="news-eyebrow">KHÁM PHÁ</span>
+          <h2>Tin tức mới nhất</h2>
+        </div>
+        <span class="news-heading-note" id="resultCount">12 bài viết</span>
+      </div>
+
+      <div class="news-toolbar">
+        <div class="news-filter-list" id="categoryFilters" aria-label="Lọc theo danh mục">
+          <button class="news-filter active" data-category="all" type="button">Tất cả</button>
+          <button class="news-filter" data-category="gt" type="button">Guitar</button>
+          <button class="news-filter" data-category="gtbass" type="button">Guitar Bass</button>
+          <button class="news-filter" data-category="trong" type="button">Trống</button>
+          <button class="news-filter" data-category="piano" type="button">Piano</button>
+          <button class="news-filter" data-category="dj" type="button">DJ & Producer</button>
+          <button class="news-filter" data-category="news" type="button">Tin tức</button>
+        </div>
+        <div class="news-tools">
+          <label class="news-search">
+            <i class="bi bi-search"></i>
+            <input type="search" id="newsSearch" placeholder="Tìm bài viết..." aria-label="Tìm bài viết">
+          </label>
+          <select id="newsSort" class="news-sort" aria-label="Sắp xếp bài viết">
+            <option value="newest">Mới nhất</option>
+            <option value="oldest">Cũ nhất</option>
+            <option value="az">Tên A–Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="news-card-grid" id="newsGrid" aria-live="polite"></div>
+      <div class="news-empty d-none" id="newsEmpty">
+        <i class="bi bi-journal-x"></i>
+        <h3>Không tìm thấy bài viết</h3>
+        <p>Thử đổi từ khóa hoặc chọn danh mục khác nhé.</p>
+      </div>
+      <nav class="news-pagination" id="newsPagination" aria-label="Phân trang"></nav>
+    </section>
+
+    <section class="news-newsletter">
+      <div class="container news-newsletter-inner">
+        <div>
+          <span class="news-eyebrow">KẾT NỐI CÙNG NHẤT THÁI</span>
+          <h2>Luôn bắt nhịp với thế giới âm nhạc</h2>
+          <p>Theo dõi những bài viết, mẹo sử dụng và thông tin nhạc cụ mới.</p>
+        </div>
+        <a href="products.html" class="news-newsletter-button">Khám phá nhạc cụ <i class="bi bi-arrow-right"></i></a>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="bg-dark text-white pt-5 pb-3 mt-5">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-6 col-lg-4">
+          <h4 class="fw-bold text-uppercase">Nhạc Cụ Nhất Thái®</h4>
+          <p class="text-secondary">
+            Địa chỉ: Số 123 Đường ABC, TP. HCM<br>
+            Điện thoại: 0123 456 789
+          </p>
+          <div class="d-flex gap-3 fs-4">
+            <a href="#" class="text-white"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="text-white"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-4">
+          <h5 class="fw-bold">Danh mục sản phẩm</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">Guitar điện</a></li>
+            <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">Guitar bass</a></li>
+            <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">DJ Producer</a></li>
+            <li class="mb-2"><a href="products.html" class="text-secondary text-decoration-none">Trống</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-6 col-lg-4">
+          <h5 class="fw-bold">Hỗ trợ khách hàng</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="new.html" class="text-secondary text-decoration-none">Hướng dẫn mua hàng</a></li>
+            <li class="mb-2"><a href="new.html" class="text-secondary text-decoration-none">Chính sách đổi trả</a></li>
+            <li class="mb-2"><a href="new.html" class="text-secondary text-decoration-none">Tin tức & Kiến thức</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-top border-secondary mt-4 pt-3 text-center text-secondary small">
+        © 2026 Shop Nhạc Cụ Nhất Thái. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <div class="news-modal" id="articleModal" aria-hidden="true">
+    <div class="news-modal-backdrop" data-close-modal></div>
+    <article class="news-modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="news-modal-close" type="button" aria-label="Đóng bài viết" data-close-modal><i class="bi bi-x-lg"></i></button>
+      <img class="news-modal-image" id="modalImage" src="" alt="">
+      <div class="news-modal-body">
+        <span class="news-tag" id="modalCategory"></span>
+        <div class="news-meta" id="modalMeta"></div>
+        <h2 id="modalTitle"></h2>
+        <p class="news-modal-lead" id="modalExcerpt"></p>
+        <div class="news-article-content" id="modalContent"></div>
+        <div class="news-modal-bottom"><span>Shop Nhạc Cụ Nhất Thái</span><button type="button" data-close-modal>Đóng bài viết</button></div>
+      </div>
+    </article>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/countCart.js"></script>
+  <script src="js/new.js"></script>
+</body>
+
+</html>
